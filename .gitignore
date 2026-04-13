@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+vosk-model-small-ru-0.22/
+
+submission.csv
+submission_comma.csv
+submission_no_header.csv
+train_transcripts_small.csv
+train_metadata.csv
+test_metadata.csv
+metrics_summary.csv
